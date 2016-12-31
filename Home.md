@@ -7,5 +7,5 @@ That is Panama.
 
 [Check out the second wiki page to have all your dreams come true](https://github.com/zohairakhtar/FirstOwnRepo/wiki/Of-All-Times)
 
-![This is the image](Giganews-homsepage.png)
+[[Giganews-homsepage.png]]
 
