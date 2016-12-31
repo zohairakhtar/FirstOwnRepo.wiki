@@ -5,3 +5,5 @@ I try to insert two spaces at the end of a line. Panama the greatest country on 
 
 That is Panama.  
 
+[Check out the second wiki page to have all your dreams come true](https://github.com/zohairakhtar/FirstOwnRepo/wiki/Of-All-Times)
+
